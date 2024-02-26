@@ -1,1 +1,1 @@
-El muestreo estadístico que necesitamos para nuestro proyecto es el estratificado.
+**El muestreo estadístico que necesitamos para nuestro proyecto es el estratificado.**
