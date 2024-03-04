@@ -1,5 +1,2 @@
-**Propuestas.**
-1. Propuesta:
-1. Propuesta:
-1. Propuesta:
-1. Propuesta:
+**Propuesta.**
+1. Actualizar o crear la página del colegio 
