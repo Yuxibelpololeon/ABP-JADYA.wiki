@@ -1,1 +1,1 @@
-* Tendremos que crear una página donde demos información necesaria para la comunidad educativa.
+* Vamos a ofrecerle deliciosos sándwiches a nuestra comunidad educativa.
