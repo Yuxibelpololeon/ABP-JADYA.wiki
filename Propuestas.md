@@ -1,2 +1,2 @@
 **Propuesta.**
-1. Actualizar o crear la página del colegio 
+1. Venta de deliciosos de sándwiches. 
