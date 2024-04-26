@@ -3,7 +3,7 @@
 **ENCUESTA**
 * ¿Quiéren que hagamos combinaciones creativas de sabores?
 * ¿Cuál es su presupuesto para un sándwich?
-* ¿Qué tamaño les gustaría que fueran?
+*  ¿ De qué tamaño les gustaría que fueran?
 *Qué precio les gustaría que tuviera? 
 * ¿Qué ingredientes les gustaría que tuvieran?
 * ¿Les gustaría que tuviéramos una clase de bebida?
